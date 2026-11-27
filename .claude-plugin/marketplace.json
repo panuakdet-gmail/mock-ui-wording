@@ -1,0 +1,31 @@
+{
+  "name": "ui-wording-skills",
+  "id": "ui-wording-skills",
+  "owner": {
+    "name": "Panuakdet Suwannatat"
+  },
+  "metadata": {
+    "description": "A Claude Code skill with 13 wording rules for the texts a program shows its users: messages, buttons, labels, mails",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ui-wording",
+      "source": "./",
+      "description": "Wording rules for every text a user of a program reads, so the reader cannot misread the text and knows what to do next",
+      "version": "1.0.0",
+      "author": {
+        "name": "Panuakdet Suwannatat"
+      },
+      "keywords": [
+        "writing",
+        "ux-writing",
+        "ui-text",
+        "error-messages",
+        "plain-english",
+        "workflow"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

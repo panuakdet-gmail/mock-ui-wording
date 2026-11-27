@@ -1,0 +1,20 @@
+{
+  "name": "ui-wording",
+  "description": "Wording rules for every text a user of a program reads (screens, buttons, labels, error and status messages, mails), so the reader cannot misread the text and knows what to do next.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Panuakdet Suwannatat"
+  },
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "ux-writing",
+    "ui-text",
+    "error-messages",
+    "plain-english",
+    "workflow"
+  ],
+  "skills": [
+    "./skills/mock-ui-wording"
+  ]
+}
